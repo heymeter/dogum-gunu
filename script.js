@@ -148,25 +148,25 @@ photo.addEventListener("click", () => {
 const memories = [
 
     {
-        img:"assets/photos/ilk-an.jpg",
+        img:"ilk-an.jpg",
         title:"İlk Anımız ❤️",
         text:"Bazen hayatımıza giren bir insanın ne kadar özel olacağını ilk anda anlayamayız... Ama sen benim için zamanla en güzel hikâyeye dönüştün."
     },
 
     {
-        img:"assets/photos/foto2.jpg",
+        img:"foto2.jpg",
         title:"Birlikte ❤️",
         text:"Seninle geçen her gün, bir öncekinden daha güzel olmaya başladı."
     },
 
     {
-        img:"assets/photos/foto3.jpg",
+        img:"foto3.jpg",
         title:"En Güzel Gülüş ❤️",
         text:"Gülüşünü görmek, bütün yorgunluğumu unutturuyor."
     },
 
     {
-        img:"assets/photos/foto4.jpg",
+        img:"foto4.jpg",
         title:"İyi ki Varsın ❤️",
         text:"Hayatıma geldiğin için her gün şükrediyorum."
     }

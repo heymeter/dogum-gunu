@@ -49,8 +49,8 @@ startBtn.addEventListener("click", function(){
     
 });;
 const text = 
-"Tanıştığımız zaman geçirdiğim kazadan dolayı epey kötü günler geçiriyordum.\n\n" +
-"Seninle tanıştığım günler, bu kötü günlerimin en güzel anları oldu.\n\n" +
+"Tanıştığımız zaman geçirdiğim kazadan dolayı kötü günler geçiriyordum.\n\n" +
+"Seninle tanıştığım günler, bu kötü günlerin en güzel anları oldu.\n\n" +
 "Seninle birlikte olduğumda, hayatın ne kadar güzel olduğunu hatırladım.\n\n" +
 "Her şey için teşekkür ederim ve seni çok seviyorum ❤️\n\n"
 

@@ -150,7 +150,7 @@ const memories = [
     {
         img:"ilk-an.jpg",
         title:"İlk Anımız ❤️",
-        text:"Bazen hayatımıza giren bir insanın ne kadar özel olacağını ilk anda anlayamayız... Ama sen benim için zamanla en güzel hikâyeye dönüştün."
+        text:"Hayatıma girdiğin ilk anlarda benim için bu kadar özel birisi olacağını düşünmezdim ama sen benim için zamanla en güzel hikâyeye dönüştün."
     },
 
     {
